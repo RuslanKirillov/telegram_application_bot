@@ -1,0 +1,9 @@
+{
+    "select_language": "Выберите язык / Choose language:",
+    "admin_welcome": "You are logged in as administrator. Use /admin for the control panel.",
+    "welcome": "Welcome! Please share your phone number by pressing the button below:",
+    "share_phone_button": "Send phone number",
+    "application_accepted": "Thank you! Your application №{application_id} has been accepted.",
+    "invalid_phone": "Please send a valid phone number.",
+    "language_changed": "Language changed to English 🇬🇧"
+}

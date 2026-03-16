@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.git/
+app/
+log/
+logs/
+user_languages.json
+settings.json

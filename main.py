@@ -9,7 +9,7 @@ from database.db import db
 from handlers import admin_router, client_router
 #testCode
 # Создаем папку для логов, если её нет
-os.makedirs('log', exist_ok=True)
+os.makedirs('/app/logs', exist_ok=True)
 
 # Формируем имя файла с датой, например: bot_2025-06-16.log
 log_filename = datetime.now().strftime('/app/logs/bot_%Y-%m-%d_%H-%M-%S.log')
