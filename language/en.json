@@ -5,5 +5,42 @@
     "share_phone_button": "Send phone number",
     "application_accepted": "Thank you! Your application №{application_id} has been accepted.",
     "invalid_phone": "Please send a valid phone number.",
-    "language_changed": "Language changed to English 🇬🇧"
+    "language_changed": "Language changed to English 🇬🇧",
+
+    "no_access": "You don't have access to this command.",
+    "admin_panel_title": "Admin panel:",
+    "btn_active_apps": "Active applications",
+    "btn_closed_apps": "Closed applications",
+    "btn_statistics": "Statistics",
+    "btn_settings": "Settings",
+    "btn_change_language": "Change language",
+
+    "no_active_apps": "No active applications.",
+    "no_closed_apps": "No closed applications.",
+    "status_not_taken": "❌ Not taken",
+    "status_in_progress": "👨‍💻 In progress (admin ID: {admin_id})",
+    "btn_take_app": "Take application",
+    "btn_close_app": "Close application",
+    "app_card_active": "📄 Application №{app_id}\n👤 Name: {first_name}\n📞 Phone: {phone}\n🕒 Created: {created_at} (UTC)\n🔹 Status: {status}",
+    "app_card_closed": "📄 Application №{app_id} (CLOSED)\n👤 Name: {first_name}\n📞 Phone: {phone}\n🕒 Created: {created_at} (UTC)\n🕒 Closed: {closed_at} (UTC)\n👨‍💻 Admin ID: {admin_id}\n━━━━━━━━━━━━━━━━━━━━",
+    "closed_apps_header_30": "Last 30 closed applications:\n\n",
+    "closed_apps_header_all": "All closed applications:\n\n",
+    "app_taken_suffix": "\n✅ Application taken by @{admin_username}",
+    "status_label": "🔹 Status:",
+    "status_closed_label": "🔹 Status: ✅ CLOSED",
+
+    "stats_menu_title": "Statistics menu:",
+    "btn_user_list": "1. Get user list",
+    "btn_back_to_menu": "2. Back to menu",
+    "no_users": "No users found.",
+    "select_action": "Select action:",
+    "btn_back_to_admin": "Back to admin panel",
+
+    "settings_menu_title": "Settings menu:",
+    "btn_change_greeting": "Change welcome message",
+    "btn_add_admin": "Add administrator",
+    "in_development": "In development...",
+    "current_greeting_prompt": "Current welcome message:\n\n{greeting}\n\nEnter new:",
+    "empty_message_error": "Message cannot be empty. Try again.",
+    "greeting_updated": "Welcome message updated to:\n\n{greeting}"
 }

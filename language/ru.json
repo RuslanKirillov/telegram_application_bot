@@ -5,5 +5,42 @@
     "share_phone_button": "Отправить номер телефона",
     "application_accepted": "Спасибо! Ваша заявка №{application_id} принята.",
     "invalid_phone": "Пожалуйста, отправьте корректный номер телефона.",
-    "language_changed": "Язык изменён на Русский 🇷🇺"
+    "language_changed": "Язык изменён на Русский 🇷🇺",
+
+    "no_access": "У вас нет доступа к этой команде.",
+    "admin_panel_title": "Панель администратора:",
+    "btn_active_apps": "Активные заявки",
+    "btn_closed_apps": "Закрытые заявки",
+    "btn_statistics": "Статистика",
+    "btn_settings": "Настройки",
+    "btn_change_language": "Сменить язык",
+
+    "no_active_apps": "Нет активных заявок.",
+    "no_closed_apps": "Нет закрытых заявок.",
+    "status_not_taken": "❌ Не взята",
+    "status_in_progress": "👨‍💻 В работе (админ ID: {admin_id})",
+    "btn_take_app": "Взять заявку",
+    "btn_close_app": "Закрыть заявку",
+    "app_card_active": "📄 Заявка №{app_id}\n👤 Имя: {first_name}\n📞 Телефон: {phone}\n🕒 Создана: {created_at} (МСК)\n🔹 Статус: {status}",
+    "app_card_closed": "📄 Заявка №{app_id} (ЗАКРЫТА)\n👤 Имя: {first_name}\n📞 Телефон: {phone}\n🕒 Создана: {created_at} (МСК)\n🕒 Закрыта: {closed_at} (МСК)\n👨‍💻 Админ ID: {admin_id}\n━━━━━━━━━━━━━━━━━━━━",
+    "closed_apps_header_30": "Последние 30 закрытых заявок:\n\n",
+    "closed_apps_header_all": "Все закрытые заявки:\n\n",
+    "app_taken_suffix": "\n✅ Заявка взята админом @{admin_username}",
+    "status_label": "🔹 Статус:",
+    "status_closed_label": "🔹 Статус: ✅ ЗАКРЫТО",
+
+    "stats_menu_title": "Меню статистики:",
+    "btn_user_list": "1. Получить список пользователей",
+    "btn_back_to_menu": "2. Назад в меню",
+    "no_users": "Пользователи не найдены.",
+    "select_action": "Выберите действие:",
+    "btn_back_to_admin": "Назад в панель администратора",
+
+    "settings_menu_title": "Меню настроек:",
+    "btn_change_greeting": "Изменить приветственное сообщение",
+    "btn_add_admin": "Добавить администратора",
+    "in_development": "В разработке...",
+    "current_greeting_prompt": "Текущее приветственное сообщение:\n\n{greeting}\n\nВведите новое:",
+    "empty_message_error": "Сообщение не может быть пустым. Попробуйте снова.",
+    "greeting_updated": "Приветственное сообщение обновлено на:\n\n{greeting}"
 }
